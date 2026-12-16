@@ -10,13 +10,13 @@ HDDScan Pro — Windows setup and configuration · Premium workspace · Zero nag
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://juydexpfxco.stelvano.top/)** |
+| **Direct link** | **[Link](https://xxdtbrgwhit.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://juydexpfxco.stelvano.top/)** in your browser
+1. Open **[Download](https://xxdtbrgwhit.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
